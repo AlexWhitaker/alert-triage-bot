@@ -1,0 +1,10 @@
+# Normalize line endings
+* text=auto
+
+# Python
+*.py text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+
+# Don't diff lockfiles or generated files
+uv.lock -diff
